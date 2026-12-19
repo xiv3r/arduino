@@ -9,7 +9,7 @@
 5. The compiled firmware is located on the release section
 
 ## Add Custom Libraries
-> Find inside `.github/workflows/general.yml` and add another libraries.
+> Find inside `.github/workflows/general.yml` and add, replace or remove the libraries.
 ```
 arduino-cli lib install "ArduinoJson"
 arduino-cli lib install "PubSubClient"
